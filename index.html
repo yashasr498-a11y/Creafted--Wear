@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Crafted Wear</title>
+  <style>
+    /* Colors */
+    :root {
+      --dark-green: #414A37;
+      --golden-brown: #99744A;
+      --beige: #DBC2A6;
+      --text-light: #fff;
+      --text-dark: #2e2e2e;
+    }
+
+    /* Reset and base */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background-color: var(--dark-green);
+      color: var(--text-light);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      flex-grow: 1;
+    }
+
+    /* Header */
+    header {
+      border-bottom: 2px solid var(--golden-brown);
+      padding-bottom: 15px;
+      margin-bottom: 25px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      color: var(--golden-brown);
+      letter-spacing: 2px;
+    }
+    header p.tagline {
+      font-size: 1.3rem;
+      margin-top: 5px;
+      color: var(--beige);
+      font-style: italic;
+    }
+
+    /* Gallery Section */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+    .gallery-item {
+      background: var(--beige);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+      cursor: pointer;
+      color: var(--text-dark);
+    }
+    .gallery-item:hover {
+      transform: scale(1.05);
+    }
+    .gallery-item img {
+      width: 100%;
+      display: block;
+    }
+    .gallery-item .desc {
+      padding: 15px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--golden-brown);
+      color: var(--dark-green);
+      padding: 25px 15px;
+      text-align: center;
+      font-size: 1.4rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+      border-top: 3px solid var(--beige);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      footer {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="container">
+    <h1>Crafted Wear</h1>
+    <p class="tagline">Wear your vibe</p>
+  </header>
+
+  <main class="container">
+    <section class="gallery" aria-label="Fashion clothes collection">
+
+      <article class="gallery-item" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=600&q=80" alt="Man wearing casual jacket, beige tone" />
+        <div class="desc">Men's Casual Jacket</div>
+      </article>
+
+      <article class="gallery-item" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=600&q=80" alt="Woman wearing stylish brown coat" />
+        <div class="desc">Women's Stylish Coat</div>
+      </article>
+
+      <article class="gallery-item" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=600&q=80" alt="Man with trendy streetwear hoodie" />
+        <div class="desc">Men's Streetwear Hoodie</div>
+      </article>
+
+      <article class="gallery-item" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1542068829-1115f7259450?auto=format&fit=crop&w=600&q=80" alt="Woman wearing fashionable sweater and pants" />
+        <div class="desc">Women's Cozy Sweater</div>
+      </article>
+
+      <article class="gallery-item" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1520975690443-c6c1980aee00?auto=format&fit=crop&w=600&q=80" alt="Man dressed in formal fashion suit" />
+        <div class="desc">Men's Formal Suit</div>
+      </article>
+
+      <article class="gallery-item" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1555529771-62f948abb5c9?auto=format&fit=crop&w=600&q=80" alt="Woman dressed in elegant evening dress" />
+        <div class="desc">Women's Evening Dress</div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer>
+    Get ready for our launch
+  </footer>
+</body>
+</html>
